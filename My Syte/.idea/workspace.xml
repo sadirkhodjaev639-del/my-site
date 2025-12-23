@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="e59bafca-cb24-4baa-8191-d88bd9fa8e24" name="Default Changelist" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="HTML File" />
+        <option value="CSS File" />
+      </list>
+    </option>
+  </component>
+  <component name="ProjectId" id="35KKXunY3sPrzyJvwCGVXeKRqpc" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showExcludedFiles" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">
+    <property name="DefaultHtmlFileTemplate" value="HTML File" />
+    <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
+    <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="list.type.of.created.stylesheet" value="CSS" />
+    <property name="node.js.detected.package.eslint" value="true" />
+    <property name="node.js.detected.package.tslint" value="true" />
+    <property name="node.js.path.for.package.eslint" value="project" />
+    <property name="node.js.path.for.package.tslint" value="project" />
+    <property name="node.js.selected.package.eslint" value="(autodetect)" />
+    <property name="node.js.selected.package.tslint" value="(autodetect)" />
+  </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e59bafca-cb24-4baa-8191-d88bd9fa8e24" name="Default Changelist" comment="" />
+      <created>1762853366279</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1762853366279</updated>
+      <workItem from="1762853371844" duration="925000" />
+      <workItem from="1762854321354" duration="163000" />
+      <workItem from="1762854511834" duration="197000" />
+      <workItem from="1762854765908" duration="394000" />
+      <workItem from="1762855192454" duration="494000" />
+      <workItem from="1762855707003" duration="1281000" />
+      <workItem from="1762857006910" duration="1779000" />
+      <workItem from="1762858819289" duration="1918000" />
+      <workItem from="1763027358248" duration="1895000" />
+      <workItem from="1763029296308" duration="306000" />
+      <workItem from="1763034765553" duration="132000" />
+      <workItem from="1763203996088" duration="1256000" />
+      <workItem from="1763205383735" duration="624000" />
+      <workItem from="1763206040309" duration="1778000" />
+      <workItem from="1763207848770" duration="138000" />
+      <workItem from="1763287450717" duration="516000" />
+      <workItem from="1763374176098" duration="115000" />
+      <workItem from="1763375632515" duration="7000" />
+      <workItem from="1763375927028" duration="988000" />
+      <workItem from="1763546492837" duration="5000" />
+      <workItem from="1763781682798" duration="917000" />
+      <workItem from="1764256502126" duration="148000" />
+      <workItem from="1764347987574" duration="1299000" />
+      <workItem from="1765987079903" duration="141000" />
+      <workItem from="1766228107708" duration="32000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="1" />
+  </component>
+  <component name="WindowStateProjectService">
+    <state x="616" y="240" key="run.anything.popup" timestamp="1763207811631">
+      <screen x="0" y="0" width="1920" height="1040" />
+    </state>
+    <state x="616" y="240" key="run.anything.popup/0.0.1920.1040@0.0.1920.1040" timestamp="1763207811631" />
+  </component>
+</project>
